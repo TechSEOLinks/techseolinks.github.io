@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
   brandName: "TechSEOLinks",
 
   // Where enquiries from the contact form are sent.
-  email: "hello@example.com",
+  email: "ahtasham66679@gmail.com",
 
   // WhatsApp number in international format, digits only, e.g. "923001234567".
   // Leave it empty ("") to hide all WhatsApp buttons.
