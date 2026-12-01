@@ -1,0 +1,4 @@
+# Private files that must not be uploaded
+*.ogg
+.claude/
+.DS_Store
